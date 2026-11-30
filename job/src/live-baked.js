@@ -4,7 +4,7 @@ export default {
   "meta": {
     "unemploymentPeriod": "October 2026",
     "overdosePeriod": "12 months ending Jun 2026",
-    "updated": "2026-11-23",
+    "updated": "2026-11-30",
     "nchsPeriod": "2025 Q2",
     "seriesGaps": {
       "unemployment": [
@@ -21,67 +21,67 @@ export default {
     "sourceStatus": {
       "BLS": {
         "status": "ok",
-        "attempted": "2026-11-23",
-        "retrieved": "2026-11-23",
+        "attempted": "2026-11-30",
+        "retrieved": "2026-11-30",
         "period": "October 2026"
       },
       "CDC": {
         "status": "ok",
-        "attempted": "2026-11-23",
-        "retrieved": "2026-11-23",
+        "attempted": "2026-11-30",
+        "retrieved": "2026-11-30",
         "period": "12 months ending Jun 2026"
       },
       "NCHS": {
         "status": "ok",
-        "attempted": "2026-11-23",
-        "retrieved": "2026-11-23",
+        "attempted": "2026-11-30",
+        "retrieved": "2026-11-30",
         "period": "2025 Q2"
       },
       "Census": {
         "status": "ok",
-        "attempted": "2026-11-23",
-        "retrieved": "2026-11-23",
+        "attempted": "2026-11-30",
+        "retrieved": "2026-11-30",
         "period": "ACS 2025"
       },
       "FBI": {
         "status": "ok",
-        "attempted": "2026-11-23",
-        "retrieved": "2026-11-23",
+        "attempted": "2026-11-30",
+        "retrieved": "2026-11-30",
         "period": "FBI 2025"
       },
       "CPI": {
         "status": "ok",
-        "attempted": "2026-11-23",
-        "retrieved": "2026-11-23",
+        "attempted": "2026-11-30",
+        "retrieved": "2026-11-30",
         "period": "CPI-U 2018–2024"
       },
       "PP": {
         "status": "ok",
-        "attempted": "2026-11-23",
-        "retrieved": "2026-11-23",
+        "attempted": "2026-11-30",
+        "retrieved": "2026-11-30",
         "period": "November 2026"
       },
       "ICE": {
         "status": "ok",
-        "attempted": "2026-11-23",
-        "retrieved": "2026-11-23",
+        "attempted": "2026-11-30",
+        "retrieved": "2026-11-30",
         "period": "FY2026, data to Jul 9, 2026"
       },
       "SNAP": {
         "status": "ok",
-        "attempted": "2026-11-23",
-        "retrieved": "2026-11-23",
+        "attempted": "2026-11-30",
+        "retrieved": "2026-11-30",
         "period": "FY2025"
       },
       "Cities": {
         "status": "ok",
-        "attempted": "2026-11-23",
-        "retrieved": "2026-11-23",
+        "attempted": "2026-11-30",
+        "retrieved": "2026-11-30",
         "period": "ACS 2025"
       }
     },
-    "attempted": "2026-11-23",
-    "generation": "2026-11-23-cd3f3d",
+    "attempted": "2026-11-30",
+    "generation": "2026-11-30-da31a1",
     "vintages": {
       "income": "ACS 2025",
       "violentCrime": "FBI 2025",
@@ -1491,7 +1491,7 @@ export default {
       "iceDetained": 0,
       "snapBenefits": 324587747,
       "ppCenters": 1,
-      "ppVirtual": 1
+      "ppVirtual": 0
     },
     "FL": {
       "unemployment": 4.3,
@@ -7806,7 +7806,7 @@ export default {
       ],
       "iceDetained": 147,
       "snapBenefits": 1360889550,
-      "ppCenters": 18,
+      "ppCenters": 17,
       "ppVirtual": 1
     },
     "WY": {
