@@ -4,7 +4,7 @@ export default {
   "meta": {
     "unemploymentPeriod": "October 2026",
     "overdosePeriod": "12 months ending Jun 2026",
-    "updated": "2026-11-30",
+    "updated": "2026-12-15",
     "nchsPeriod": "2025 Q2",
     "seriesGaps": {
       "unemployment": [
@@ -21,74 +21,74 @@ export default {
     "sourceStatus": {
       "BLS": {
         "status": "ok",
-        "attempted": "2026-11-30",
-        "retrieved": "2026-11-30",
+        "attempted": "2026-12-15",
+        "retrieved": "2026-12-15",
         "period": "October 2026"
       },
       "CDC": {
         "status": "ok",
-        "attempted": "2026-11-30",
-        "retrieved": "2026-11-30",
+        "attempted": "2026-12-15",
+        "retrieved": "2026-12-15",
         "period": "12 months ending Jun 2026"
       },
       "NCHS": {
         "status": "ok",
-        "attempted": "2026-11-30",
-        "retrieved": "2026-11-30",
+        "attempted": "2026-12-15",
+        "retrieved": "2026-12-15",
         "period": "2025 Q2"
       },
       "Census": {
         "status": "ok",
-        "attempted": "2026-11-30",
-        "retrieved": "2026-11-30",
+        "attempted": "2026-12-15",
+        "retrieved": "2026-12-15",
         "period": "ACS 2025"
       },
       "FBI": {
         "status": "ok",
-        "attempted": "2026-11-30",
-        "retrieved": "2026-11-30",
+        "attempted": "2026-12-15",
+        "retrieved": "2026-12-15",
         "period": "FBI 2025"
       },
       "CPI": {
         "status": "ok",
-        "attempted": "2026-11-30",
-        "retrieved": "2026-11-30",
+        "attempted": "2026-12-15",
+        "retrieved": "2026-12-15",
         "period": "CPI-U 2018–2024"
       },
       "PP": {
         "status": "ok",
-        "attempted": "2026-11-30",
-        "retrieved": "2026-11-30",
-        "period": "November 2026"
+        "attempted": "2026-12-15",
+        "retrieved": "2026-12-15",
+        "period": "December 2026"
       },
       "ICE": {
         "status": "ok",
-        "attempted": "2026-11-30",
-        "retrieved": "2026-11-30",
+        "attempted": "2026-12-15",
+        "retrieved": "2026-12-15",
         "period": "FY2026, data to Jul 9, 2026"
       },
       "SNAP": {
         "status": "ok",
-        "attempted": "2026-11-30",
-        "retrieved": "2026-11-30",
+        "attempted": "2026-12-15",
+        "retrieved": "2026-12-15",
         "period": "FY2025"
       },
       "Cities": {
         "status": "ok",
-        "attempted": "2026-11-30",
-        "retrieved": "2026-11-30",
+        "attempted": "2026-12-15",
+        "retrieved": "2026-12-15",
         "period": "ACS 2025"
       }
     },
-    "attempted": "2026-11-30",
-    "generation": "2026-11-30-da31a1",
+    "attempted": "2026-12-15",
+    "generation": "2026-12-15-00721b",
     "vintages": {
       "income": "ACS 2025",
       "violentCrime": "FBI 2025",
       "propertyCrime": "FBI 2025",
       "iceDetained": "ICE FY2026, data to Jul 9, 2026",
       "snapBenefits": "USDA FY2025",
-      "ppCenters": "Planned Parenthood directory, November 2026",
+      "ppCenters": "Planned Parenthood directory, December 2026",
       "cityIncome": "ACS 2025"
     },
     "cpiAnnual": {
@@ -102,7 +102,7 @@ export default {
     },
     "icePeriod": "FY2026, data to Jul 9, 2026",
     "snapPeriod": "FY2025",
-    "ppPeriod": "November 2026",
+    "ppPeriod": "December 2026",
     "cityIncomePeriod": "ACS 2025"
   },
   "states": {
@@ -7498,7 +7498,7 @@ export default {
       ],
       "iceDetained": 1174,
       "snapBenefits": 2002310923,
-      "ppCenters": 29,
+      "ppCenters": 30,
       "ppVirtual": 2
     },
     "WV": {

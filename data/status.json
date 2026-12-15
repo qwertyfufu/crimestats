@@ -1,68 +1,68 @@
 {
-  "lastRun": "2026-11-30T19:12:24.989Z",
+  "lastRun": "2026-12-15T01:42:15.770Z",
   "publishedThisRun": true,
   "signed": true,
-  "dataUpdated": "2026-11-30",
-  "generation": "2026-11-30-da31a1",
+  "dataUpdated": "2026-12-15",
+  "generation": "2026-12-15-00721b",
   "sources": {
     "BLS": {
       "status": "ok",
-      "attempted": "2026-11-30",
-      "retrieved": "2026-11-30",
+      "attempted": "2026-12-15",
+      "retrieved": "2026-12-15",
       "period": "October 2026"
     },
     "CDC": {
       "status": "ok",
-      "attempted": "2026-11-30",
-      "retrieved": "2026-11-30",
+      "attempted": "2026-12-15",
+      "retrieved": "2026-12-15",
       "period": "12 months ending Jun 2026"
     },
     "NCHS": {
       "status": "ok",
-      "attempted": "2026-11-30",
-      "retrieved": "2026-11-30",
+      "attempted": "2026-12-15",
+      "retrieved": "2026-12-15",
       "period": "2025 Q2"
     },
     "Census": {
       "status": "ok",
-      "attempted": "2026-11-30",
-      "retrieved": "2026-11-30",
+      "attempted": "2026-12-15",
+      "retrieved": "2026-12-15",
       "period": "ACS 2025"
     },
     "FBI": {
       "status": "ok",
-      "attempted": "2026-11-30",
-      "retrieved": "2026-11-30",
+      "attempted": "2026-12-15",
+      "retrieved": "2026-12-15",
       "period": "FBI 2025"
     },
     "CPI": {
       "status": "ok",
-      "attempted": "2026-11-30",
-      "retrieved": "2026-11-30",
+      "attempted": "2026-12-15",
+      "retrieved": "2026-12-15",
       "period": "CPI-U 2018–2024"
     },
     "PP": {
       "status": "ok",
-      "attempted": "2026-11-30",
-      "retrieved": "2026-11-30",
-      "period": "November 2026"
+      "attempted": "2026-12-15",
+      "retrieved": "2026-12-15",
+      "period": "December 2026"
     },
     "ICE": {
       "status": "ok",
-      "attempted": "2026-11-30",
-      "retrieved": "2026-11-30",
+      "attempted": "2026-12-15",
+      "retrieved": "2026-12-15",
       "period": "FY2026, data to Jul 9, 2026"
     },
     "SNAP": {
       "status": "ok",
-      "attempted": "2026-11-30",
-      "retrieved": "2026-11-30",
+      "attempted": "2026-12-15",
+      "retrieved": "2026-12-15",
       "period": "FY2025"
     },
     "Cities": {
       "status": "ok",
-      "attempted": "2026-11-30",
-      "retrieved": "2026-11-30",
+      "attempted": "2026-12-15",
+      "retrieved": "2026-12-15",
       "period": "ACS 2025"
     }
   }
