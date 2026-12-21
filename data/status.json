@@ -1,68 +1,69 @@
 {
-  "lastRun": "2026-12-15T01:42:15.770Z",
+  "lastRun": "2026-12-21T15:19:21.809Z",
   "publishedThisRun": true,
   "signed": true,
-  "dataUpdated": "2026-12-15",
-  "generation": "2026-12-15-00721b",
+  "dataUpdated": "2026-12-21",
+  "generation": "2026-12-21-ee7d76",
   "sources": {
     "BLS": {
       "status": "ok",
-      "attempted": "2026-12-15",
-      "retrieved": "2026-12-15",
-      "period": "October 2026"
+      "attempted": "2026-12-21",
+      "retrieved": "2026-12-21",
+      "period": "November 2026"
     },
     "CDC": {
       "status": "ok",
-      "attempted": "2026-12-15",
-      "retrieved": "2026-12-15",
-      "period": "12 months ending Jun 2026"
+      "attempted": "2026-12-21",
+      "retrieved": "2026-12-21",
+      "period": "12 months ending Jul 2026"
     },
     "NCHS": {
       "status": "ok",
-      "attempted": "2026-12-15",
-      "retrieved": "2026-12-15",
+      "attempted": "2026-12-21",
+      "retrieved": "2026-12-21",
       "period": "2025 Q2"
     },
     "Census": {
       "status": "ok",
-      "attempted": "2026-12-15",
-      "retrieved": "2026-12-15",
+      "attempted": "2026-12-21",
+      "retrieved": "2026-12-21",
       "period": "ACS 2025"
     },
     "FBI": {
-      "status": "ok",
-      "attempted": "2026-12-15",
+      "status": "failed",
+      "attempted": "2026-12-21",
       "retrieved": "2026-12-15",
-      "period": "FBI 2025"
+      "period": "FBI 2025",
+      "reason": "CDE catalogue no longer lists estimated_crimes_1979_YYYY.csv"
     },
     "CPI": {
       "status": "ok",
-      "attempted": "2026-12-15",
-      "retrieved": "2026-12-15",
+      "attempted": "2026-12-21",
+      "retrieved": "2026-12-21",
       "period": "CPI-U 2018–2024"
     },
     "PP": {
       "status": "ok",
-      "attempted": "2026-12-15",
-      "retrieved": "2026-12-15",
+      "attempted": "2026-12-21",
+      "retrieved": "2026-12-21",
       "period": "December 2026"
     },
     "ICE": {
       "status": "ok",
-      "attempted": "2026-12-15",
-      "retrieved": "2026-12-15",
+      "attempted": "2026-12-21",
+      "retrieved": "2026-12-21",
       "period": "FY2026, data to Jul 9, 2026"
     },
     "SNAP": {
       "status": "ok",
-      "attempted": "2026-12-15",
-      "retrieved": "2026-12-15",
+      "attempted": "2026-12-21",
+      "retrieved": "2026-12-21",
       "period": "FY2025"
     },
     "Cities": {
       "status": "ok",
-      "attempted": "2026-12-15",
-      "retrieved": "2026-12-15",
+      "attempted": "2026-12-21",
+      "retrieved": "2026-12-21",
       "period": "ACS 2025"
     }
   }

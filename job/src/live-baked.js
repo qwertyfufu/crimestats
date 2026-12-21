@@ -2,9 +2,9 @@
 // Overlay of live-fetched fields merged over the base data in data.js.
 export default {
   "meta": {
-    "unemploymentPeriod": "October 2026",
-    "overdosePeriod": "12 months ending Jun 2026",
-    "updated": "2026-12-15",
+    "unemploymentPeriod": "November 2026",
+    "overdosePeriod": "12 months ending Jul 2026",
+    "updated": "2026-12-21",
     "nchsPeriod": "2025 Q2",
     "seriesGaps": {
       "unemployment": [
@@ -16,72 +16,73 @@ export default {
     },
     "overdoseCompleteness": {
       "minPercentComplete": 99.2,
-      "maxPendingPct": 2.7
+      "maxPendingPct": 2.9
     },
     "sourceStatus": {
       "BLS": {
         "status": "ok",
-        "attempted": "2026-12-15",
-        "retrieved": "2026-12-15",
-        "period": "October 2026"
+        "attempted": "2026-12-21",
+        "retrieved": "2026-12-21",
+        "period": "November 2026"
       },
       "CDC": {
         "status": "ok",
-        "attempted": "2026-12-15",
-        "retrieved": "2026-12-15",
-        "period": "12 months ending Jun 2026"
+        "attempted": "2026-12-21",
+        "retrieved": "2026-12-21",
+        "period": "12 months ending Jul 2026"
       },
       "NCHS": {
         "status": "ok",
-        "attempted": "2026-12-15",
-        "retrieved": "2026-12-15",
+        "attempted": "2026-12-21",
+        "retrieved": "2026-12-21",
         "period": "2025 Q2"
       },
       "Census": {
         "status": "ok",
-        "attempted": "2026-12-15",
-        "retrieved": "2026-12-15",
+        "attempted": "2026-12-21",
+        "retrieved": "2026-12-21",
         "period": "ACS 2025"
       },
       "FBI": {
-        "status": "ok",
-        "attempted": "2026-12-15",
+        "status": "failed",
+        "attempted": "2026-12-21",
         "retrieved": "2026-12-15",
-        "period": "FBI 2025"
+        "period": "FBI 2025",
+        "reason": "CDE catalogue no longer lists estimated_crimes_1979_YYYY.csv"
       },
       "CPI": {
         "status": "ok",
-        "attempted": "2026-12-15",
-        "retrieved": "2026-12-15",
+        "attempted": "2026-12-21",
+        "retrieved": "2026-12-21",
         "period": "CPI-U 2018–2024"
       },
       "PP": {
         "status": "ok",
-        "attempted": "2026-12-15",
-        "retrieved": "2026-12-15",
+        "attempted": "2026-12-21",
+        "retrieved": "2026-12-21",
         "period": "December 2026"
       },
       "ICE": {
         "status": "ok",
-        "attempted": "2026-12-15",
-        "retrieved": "2026-12-15",
+        "attempted": "2026-12-21",
+        "retrieved": "2026-12-21",
         "period": "FY2026, data to Jul 9, 2026"
       },
       "SNAP": {
         "status": "ok",
-        "attempted": "2026-12-15",
-        "retrieved": "2026-12-15",
+        "attempted": "2026-12-21",
+        "retrieved": "2026-12-21",
         "period": "FY2025"
       },
       "Cities": {
         "status": "ok",
-        "attempted": "2026-12-15",
-        "retrieved": "2026-12-15",
+        "attempted": "2026-12-21",
+        "retrieved": "2026-12-21",
         "period": "ACS 2025"
       }
     },
-    "attempted": "2026-12-15",
-    "generation": "2026-12-15-00721b",
+    "attempted": "2026-12-21",
+    "generation": "2026-12-21-ee7d76",
     "vintages": {
       "income": "ACS 2025",
       "violentCrime": "FBI 2025",
@@ -103,13 +104,15 @@ export default {
     "icePeriod": "FY2026, data to Jul 9, 2026",
     "snapPeriod": "FY2025",
     "ppPeriod": "December 2026",
-    "cityIncomePeriod": "ACS 2025"
+    "cityIncomePeriod": "ACS 2025",
+    "staleSources": [
+      "FBI"
+    ]
   },
   "states": {
     "AL": {
-      "unemployment": 3.5,
+      "unemployment": 3.6,
       "unemploymentSeries": [
-        3.1,
         3.1,
         3.1,
         3,
@@ -131,15 +134,15 @@ export default {
         3.4,
         3.4,
         3.5,
-        3.5
+        3.5,
+        3.6
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 15,
       "overdoseSeries": [
-        26,
         26,
         25,
         25,
@@ -162,17 +165,17 @@ export default {
         16,
         16,
         15,
+        15,
         15
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 22.1,
       "suicideRate": 15.9,
       "homicideRate": 11.8,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -194,10 +197,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -220,7 +223,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 67663,
       "incomeSeries": [
@@ -263,7 +267,6 @@ export default {
     "AK": {
       "unemployment": 4.3,
       "unemploymentSeries": [
-        4.6,
         4.5,
         4.5,
         4.6,
@@ -285,15 +288,15 @@ export default {
         4.3,
         4.3,
         4.3,
+        4.3,
         4.3
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
-      "overdoseRate": 40,
+      "overdoseRate": 42,
       "overdoseSeries": [
-        55,
         54,
         52,
         51,
@@ -316,17 +319,17 @@ export default {
         41,
         41,
         40,
-        40
+        40,
+        42
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 25,
       "suicideRate": 30.6,
       "homicideRate": 7.8,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -348,10 +351,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -374,7 +377,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 95220,
       "incomeSeries": [
@@ -417,7 +421,6 @@ export default {
     "AZ": {
       "unemployment": 4.9,
       "unemploymentSeries": [
-        4,
         4.1,
         4.2,
         4.2,
@@ -439,15 +442,15 @@ export default {
         4.9,
         4.9,
         4.9,
+        4.9,
         4.9
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
-      "overdoseRate": 37,
+      "overdoseRate": 38,
       "overdoseSeries": [
-        34,
         34,
         33,
         33,
@@ -470,17 +473,17 @@ export default {
         39,
         38,
         38,
-        37
+        37,
+        38
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 17.1,
       "suicideRate": 18.9,
       "homicideRate": 6.3,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -502,10 +505,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -528,7 +531,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 82940,
       "incomeSeries": [
@@ -572,7 +576,6 @@ export default {
       "unemployment": 3.8,
       "unemploymentSeries": [
         3.7,
-        3.7,
         3.8,
         3.8,
         3.9,
@@ -593,15 +596,15 @@ export default {
         4,
         3.9,
         3.9,
+        3.8,
         3.8
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 13,
       "overdoseSeries": [
-        15,
         14,
         14,
         13,
@@ -623,18 +626,18 @@ export default {
         12,
         12,
         12,
+        13,
         13,
         13
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 19.6,
       "suicideRate": 18.7,
       "homicideRate": 8.1,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -656,10 +659,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -682,7 +685,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 65588,
       "incomeSeries": [
@@ -730,7 +734,6 @@ export default {
         5.4,
         5.4,
         5.4,
-        5.4,
         5.5,
         5.5,
         5.5,
@@ -747,15 +750,15 @@ export default {
         5.1,
         5.1,
         5.1,
+        5,
         5
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 21,
       "overdoseSeries": [
-        28,
         27,
         26,
         26,
@@ -777,18 +780,18 @@ export default {
         23,
         22,
         22,
+        22,
         21,
         21
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 6.7,
       "suicideRate": 9.5,
       "homicideRate": 4.2,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -810,10 +813,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -836,7 +839,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 102159,
       "incomeSeries": [
@@ -882,7 +886,6 @@ export default {
         4.3,
         4.3,
         4.3,
-        4.3,
         4.2,
         4.2,
         4.1,
@@ -901,33 +904,34 @@ export default {
         3.9,
         4,
         4.1,
+        4.4,
         4.4
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 32,
       "overdoseSeries": [
+        30,
+        30,
+        29,
+        28,
+        28,
+        28,
+        28,
+        28,
+        29,
+        29,
+        28,
+        29,
+        30,
+        31,
+        31,
+        31,
+        31,
+        31,
         32,
-        30,
-        30,
-        29,
-        28,
-        28,
-        28,
-        28,
-        28,
-        29,
-        29,
-        28,
-        29,
-        30,
-        31,
-        31,
-        31,
-        31,
-        31,
         32,
         32,
         32,
@@ -935,14 +939,13 @@ export default {
         32
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 15.1,
       "suicideRate": 21.1,
       "homicideRate": 4.3,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -964,10 +967,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -990,7 +993,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 99729,
       "incomeSeries": [
@@ -1034,7 +1038,6 @@ export default {
       "unemployment": 5.1,
       "unemploymentSeries": [
         3.5,
-        3.5,
         3.6,
         3.7,
         3.7,
@@ -1055,15 +1058,15 @@ export default {
         5.2,
         5.1,
         5.1,
+        5.1,
         5.1
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
-      "overdoseRate": 22,
+      "overdoseRate": 23,
       "overdoseSeries": [
-        32,
         31,
         30,
         29,
@@ -1086,17 +1089,17 @@ export default {
         22,
         22,
         22,
-        22
+        22,
+        23
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 5.2,
       "suicideRate": 9.2,
       "homicideRate": 2.7,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -1118,10 +1121,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -1144,7 +1147,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 100056,
       "incomeSeries": [
@@ -1188,7 +1192,6 @@ export default {
       "unemployment": 4.6,
       "unemploymentSeries": [
         4,
-        4,
         4.1,
         4.3,
         4.4,
@@ -1209,15 +1212,15 @@ export default {
         4.8,
         4.7,
         4.6,
+        4.6,
         4.6
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
-      "overdoseRate": 24,
+      "overdoseRate": 23,
       "overdoseSeries": [
-        43,
         40,
         39,
         37,
@@ -1240,17 +1243,17 @@ export default {
         28,
         26,
         26,
-        24
+        24,
+        23
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 11.5,
       "suicideRate": 12.3,
       "homicideRate": 6.4,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -1272,10 +1275,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -1298,7 +1301,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 92520,
       "incomeSeries": [
@@ -1339,9 +1343,8 @@ export default {
       "ppVirtual": 0
     },
     "DC": {
-      "unemployment": 5.4,
+      "unemployment": 5.2,
       "unemploymentSeries": [
-        5.5,
         5.6,
         5.7,
         5.9,
@@ -1363,15 +1366,15 @@ export default {
         5.9,
         5.7,
         5.6,
-        5.4
+        5.4,
+        5.2
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
-      "overdoseRate": 47,
+      "overdoseRate": 49,
       "overdoseSeries": [
-        79,
         75,
         71,
         68,
@@ -1394,17 +1397,17 @@ export default {
         48,
         48,
         47,
-        47
+        47,
+        49
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 19.1,
       "suicideRate": 5.5,
       "homicideRate": 21.5,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -1426,10 +1429,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -1452,7 +1455,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 109505,
       "incomeSeries": [
@@ -1494,9 +1498,8 @@ export default {
       "ppVirtual": 0
     },
     "FL": {
-      "unemployment": 4.3,
+      "unemployment": 4.1,
       "unemploymentSeries": [
-        3.5,
         3.5,
         3.5,
         3.6,
@@ -1518,15 +1521,15 @@ export default {
         4.6,
         4.5,
         4.4,
-        4.3
+        4.3,
+        4.1
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 18,
       "overdoseSeries": [
-        29,
         28,
         27,
         25,
@@ -1549,17 +1552,17 @@ export default {
         18,
         18,
         18,
+        18,
         18
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 11.9,
       "suicideRate": 13.7,
       "homicideRate": 4.8,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -1581,10 +1584,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -1607,7 +1610,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 80846,
       "incomeSeries": [
@@ -1649,9 +1653,8 @@ export default {
       "ppVirtual": 1
     },
     "GA": {
-      "unemployment": 3.3,
+      "unemployment": 3.4,
       "unemploymentSeries": [
-        3.4,
         3.4,
         3.4,
         3.4,
@@ -1673,16 +1676,16 @@ export default {
         3.3,
         3.2,
         3.2,
-        3.3
+        3.3,
+        3.4
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 14,
       "overdoseSeries": [
         20,
-        20,
         19,
         19,
         19,
@@ -1701,20 +1704,20 @@ export default {
         15,
         15,
         15,
+        14,
         14,
         14,
         14,
         14
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 16.8,
       "suicideRate": 14.1,
       "homicideRate": 8.7,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -1736,10 +1739,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -1762,7 +1765,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 81847,
       "incomeSeries": [
@@ -1803,9 +1807,8 @@ export default {
       "ppVirtual": 1
     },
     "HI": {
-      "unemployment": 2.8,
+      "unemployment": 2.7,
       "unemploymentSeries": [
-        2.7,
         2.6,
         2.6,
         2.6,
@@ -1827,15 +1830,15 @@ export default {
         2.7,
         2.7,
         2.8,
-        2.8
+        2.8,
+        2.7
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
-      "overdoseRate": 20,
+      "overdoseRate": 19,
       "overdoseSeries": [
-        23,
         22,
         23,
         24,
@@ -1858,17 +1861,17 @@ export default {
         22,
         21,
         21,
-        20
+        21,
+        19
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 4.2,
       "suicideRate": 13.9,
       "homicideRate": 2.5,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -1890,10 +1893,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -1916,7 +1919,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 105013,
       "incomeSeries": [
@@ -1959,7 +1963,6 @@ export default {
     "ID": {
       "unemployment": 3.7,
       "unemploymentSeries": [
-        3.6,
         3.7,
         3.7,
         3.7,
@@ -1981,15 +1984,15 @@ export default {
         3.6,
         3.6,
         3.6,
+        3.7,
         3.7
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 14,
       "overdoseSeries": [
-        19,
         19,
         19,
         18,
@@ -2012,17 +2015,17 @@ export default {
         14,
         13,
         14,
+        14,
         14
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 14.4,
       "suicideRate": 20.2,
       "homicideRate": 1.6,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -2044,10 +2047,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -2070,7 +2073,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 84234,
       "incomeSeries": [
@@ -2111,9 +2115,8 @@ export default {
       "ppVirtual": 1
     },
     "IL": {
-      "unemployment": 4.5,
+      "unemployment": 4.3,
       "unemploymentSeries": [
-        4.8,
         4.8,
         4.7,
         4.7,
@@ -2135,15 +2138,15 @@ export default {
         4.9,
         4.7,
         4.6,
-        4.5
+        4.5,
+        4.3
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 15,
       "overdoseSeries": [
-        24,
         23,
         23,
         22,
@@ -2162,6 +2165,7 @@ export default {
         16,
         16,
         15,
+        16,
         15,
         15,
         15,
@@ -2169,14 +2173,13 @@ export default {
         15
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 11.4,
       "suicideRate": 10.9,
       "homicideRate": 7.9,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -2198,10 +2201,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -2224,7 +2227,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 86676,
       "incomeSeries": [
@@ -2265,9 +2269,8 @@ export default {
       "ppVirtual": 2
     },
     "IN": {
-      "unemployment": 3.4,
+      "unemployment": 3.5,
       "unemploymentSeries": [
-        4.1,
         4,
         3.9,
         3.8,
@@ -2289,15 +2292,15 @@ export default {
         3.3,
         3.3,
         3.4,
-        3.4
+        3.4,
+        3.5
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 17,
       "overdoseSeries": [
-        28,
         27,
         27,
         26,
@@ -2320,17 +2323,17 @@ export default {
         19,
         19,
         18,
+        17,
         17
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 16.4,
       "suicideRate": 16.7,
       "homicideRate": 6.5,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -2352,10 +2355,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -2378,7 +2381,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 74516,
       "incomeSeries": [
@@ -2424,7 +2428,6 @@ export default {
         3.5,
         3.5,
         3.5,
-        3.5,
         3.6,
         3.6,
         3.6,
@@ -2443,15 +2446,15 @@ export default {
         3.2,
         3.2,
         3.2,
+        3.3,
         3.3
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 11,
       "overdoseSeries": [
-        14,
         13,
         13,
         13,
@@ -2469,6 +2472,7 @@ export default {
         13,
         12,
         12,
+        11,
         11,
         11,
         11,
@@ -2477,14 +2481,13 @@ export default {
         11
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 10.4,
       "suicideRate": 15.7,
       "homicideRate": 2.8,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -2506,10 +2509,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -2532,7 +2535,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 76483,
       "incomeSeries": [
@@ -2575,7 +2579,6 @@ export default {
     "KS": {
       "unemployment": 3.9,
       "unemploymentSeries": [
-        3.7,
         3.8,
         3.8,
         3.8,
@@ -2597,15 +2600,15 @@ export default {
         3.8,
         3.8,
         3.8,
+        3.9,
         3.9
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 16,
       "overdoseSeries": [
-        20,
         19,
         19,
         19,
@@ -2628,17 +2631,17 @@ export default {
         16,
         16,
         16,
+        16,
         16
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 15.4,
       "suicideRate": 18.3,
       "homicideRate": 4.8,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -2660,10 +2663,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -2686,7 +2689,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 77824,
       "incomeSeries": [
@@ -2727,10 +2731,9 @@ export default {
       "ppVirtual": 0
     },
     "KY": {
-      "unemployment": 4.6,
+      "unemployment": 4.3,
       "unemploymentSeries": [
         4.9,
-        4.9,
         4.8,
         4.8,
         4.7,
@@ -2751,15 +2754,15 @@ export default {
         4.7,
         4.7,
         4.7,
-        4.6
+        4.6,
+        4.3
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 22,
       "overdoseSeries": [
-        40,
         39,
         37,
         36,
@@ -2782,17 +2785,17 @@ export default {
         24,
         24,
         23,
+        22,
         22
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 17.9,
       "suicideRate": 18,
       "homicideRate": 6.4,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -2814,10 +2817,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -2840,7 +2843,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 66447,
       "incomeSeries": [
@@ -2881,9 +2885,8 @@ export default {
       "ppVirtual": 1
     },
     "LA": {
-      "unemployment": 3.9,
+      "unemployment": 3.8,
       "unemploymentSeries": [
-        4.4,
         4.4,
         4.3,
         4.3,
@@ -2905,15 +2908,15 @@ export default {
         4.4,
         4.2,
         4,
-        3.9
+        3.9,
+        3.8
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 25,
       "overdoseSeries": [
-        41,
         39,
         37,
         36,
@@ -2936,17 +2939,17 @@ export default {
         26,
         26,
         25,
+        25,
         25
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 21.2,
       "suicideRate": 13.5,
       "homicideRate": 14,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -2968,10 +2971,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -2994,7 +2997,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 65139,
       "incomeSeries": [
@@ -3037,7 +3041,6 @@ export default {
     "ME": {
       "unemployment": 3.3,
       "unemploymentSeries": [
-        3.2,
         3.3,
         3.3,
         3.3,
@@ -3058,16 +3061,16 @@ export default {
         3.1,
         3.1,
         3.2,
+        3.3,
         3.3,
         3.3
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 25,
       "overdoseSeries": [
-        39,
         38,
         37,
         35,
@@ -3090,17 +3093,17 @@ export default {
         26,
         25,
         25,
+        25,
         25
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 11.1,
       "suicideRate": 16.8,
       "homicideRate": 2.5,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -3122,10 +3125,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -3148,7 +3151,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 81760,
       "incomeSeries": [
@@ -3189,9 +3193,8 @@ export default {
       "ppVirtual": 1
     },
     "MD": {
-      "unemployment": 3.8,
+      "unemployment": 3.7,
       "unemploymentSeries": [
-        3.4,
         3.4,
         3.5,
         3.6,
@@ -3213,15 +3216,15 @@ export default {
         4.2,
         4.1,
         3.9,
-        3.8
+        3.8,
+        3.7
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
-      "overdoseRate": 21,
+      "overdoseRate": 20,
       "overdoseSeries": [
-        35,
         34,
         33,
         31,
@@ -3244,17 +3247,17 @@ export default {
         21,
         21,
         21,
-        21
+        21,
+        20
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 11.2,
       "suicideRate": 9.7,
       "homicideRate": 8.5,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -3276,10 +3279,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -3302,7 +3305,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 107700,
       "incomeSeries": [
@@ -3343,9 +3347,8 @@ export default {
       "ppVirtual": 1
     },
     "MA": {
-      "unemployment": 4.2,
+      "unemployment": 4.1,
       "unemploymentSeries": [
-        4.1,
         4.1,
         4.2,
         4.3,
@@ -3367,15 +3370,15 @@ export default {
         4.4,
         4.3,
         4.3,
-        4.2
+        4.2,
+        4.1
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
-      "overdoseRate": 19,
+      "overdoseRate": 18,
       "overdoseSeries": [
-        28,
         27,
         26,
         25,
@@ -3398,17 +3401,17 @@ export default {
         19,
         19,
         19,
-        19
+        19,
+        18
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 3.6,
       "suicideRate": 7.8,
       "homicideRate": 2.2,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -3430,10 +3433,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -3456,7 +3459,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 106539,
       "incomeSeries": [
@@ -3497,9 +3501,8 @@ export default {
       "ppVirtual": 0
     },
     "MI": {
-      "unemployment": 5,
+      "unemployment": 4.9,
       "unemploymentSeries": [
-        5.2,
         5.3,
         5.3,
         5.3,
@@ -3521,15 +3524,15 @@ export default {
         4.9,
         5,
         5,
-        5
+        5,
+        4.9
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 17,
       "overdoseSeries": [
-        24,
         23,
         22,
         21,
@@ -3548,21 +3551,21 @@ export default {
         17,
         18,
         18,
-        17,
+        18,
+        18,
         17,
         17,
         17,
         17
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 11.5,
       "suicideRate": 13.6,
       "homicideRate": 5.1,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -3584,10 +3587,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -3610,7 +3613,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 75832,
       "incomeSeries": [
@@ -3651,9 +3655,8 @@ export default {
       "ppVirtual": 1
     },
     "MN": {
-      "unemployment": 4.6,
+      "unemployment": 4.7,
       "unemploymentSeries": [
-        3.3,
         3.3,
         3.4,
         3.5,
@@ -3675,16 +3678,16 @@ export default {
         4.3,
         4.4,
         4.5,
-        4.6
+        4.6,
+        4.7
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 17,
       "overdoseSeries": [
         20,
-        20,
         19,
         19,
         18,
@@ -3703,20 +3706,20 @@ export default {
         18,
         18,
         18,
+        17,
         17,
         17,
         17,
         17
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 9.5,
       "suicideRate": 14,
       "homicideRate": 3.3,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -3738,10 +3741,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -3764,7 +3767,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 92297,
       "incomeSeries": [
@@ -3805,9 +3809,8 @@ export default {
       "ppVirtual": 1
     },
     "MS": {
-      "unemployment": 3.4,
+      "unemployment": 3.5,
       "unemploymentSeries": [
-        3.7,
         3.8,
         3.9,
         3.9,
@@ -3829,15 +3832,15 @@ export default {
         3.6,
         3.4,
         3.3,
-        3.4
+        3.4,
+        3.5
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
-      "overdoseRate": 14,
+      "overdoseRate": 13,
       "overdoseSeries": [
-        20,
         19,
         19,
         19,
@@ -3860,17 +3863,17 @@ export default {
         14,
         14,
         14,
-        14
+        14,
+        13
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 26.8,
       "suicideRate": 15.2,
       "homicideRate": 17.6,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -3892,10 +3895,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -3918,7 +3921,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 59346,
       "incomeSeries": [
@@ -3962,7 +3966,6 @@ export default {
       "unemployment": 3.6,
       "unemploymentSeries": [
         3.8,
-        3.8,
         3.9,
         4,
         4,
@@ -3983,15 +3986,15 @@ export default {
         3.6,
         3.5,
         3.6,
+        3.6,
         3.6
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 19,
       "overdoseSeries": [
-        29,
         27,
         26,
         25,
@@ -4014,17 +4017,17 @@ export default {
         20,
         20,
         20,
+        19,
         19
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 20.3,
       "suicideRate": 18.2,
       "homicideRate": 9.1,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -4046,10 +4049,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -4072,7 +4075,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 75485,
       "incomeSeries": [
@@ -4113,9 +4117,8 @@ export default {
       "ppVirtual": 1
     },
     "MT": {
-      "unemployment": 3.1,
+      "unemployment": 3,
       "unemploymentSeries": [
-        2.9,
         2.9,
         2.9,
         3,
@@ -4137,17 +4140,17 @@ export default {
         3.2,
         3.2,
         3.1,
-        3.1
+        3.1,
+        3
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 15,
       "overdoseSeries": [
         17,
         17,
-        17,
         16,
         16,
         16,
@@ -4167,18 +4170,18 @@ export default {
         16,
         16,
         16,
+        15,
         15,
         15
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 18.6,
       "suicideRate": 25.7,
       "homicideRate": 3.9,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -4200,10 +4203,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -4226,7 +4229,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 77099,
       "incomeSeries": [
@@ -4269,40 +4273,39 @@ export default {
     "NE": {
       "unemployment": 2.8,
       "unemploymentSeries": [
+        2.9,
+        2.9,
+        2.9,
+        2.9,
+        2.9,
+        2.9,
+        2.9,
+        2.9,
+        2.9,
+        2.9,
+        3,
+        3,
+        3,
+        3.1,
+        3.1,
+        3,
+        3,
+        2.9,
+        2.9,
+        2.9,
+        2.9,
         2.8,
-        2.9,
-        2.9,
-        2.9,
-        2.9,
-        2.9,
-        2.9,
-        2.9,
-        2.9,
-        2.9,
-        2.9,
-        3,
-        3,
-        3,
-        3.1,
-        3.1,
-        3,
-        3,
-        2.9,
-        2.9,
-        2.9,
-        2.9,
         2.8
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
-      "overdoseRate": 8,
+      "overdoseRate": 9,
       "overdoseSeries": [
         7,
         7,
         7,
-        7,
         8,
         7,
         7,
@@ -4322,17 +4325,17 @@ export default {
         8,
         8,
         8,
-        8
+        9,
+        9
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 11,
       "suicideRate": 15.9,
       "homicideRate": 3.2,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -4354,10 +4357,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -4380,7 +4383,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 81614,
       "incomeSeries": [
@@ -4421,9 +4425,8 @@ export default {
       "ppVirtual": 1
     },
     "NV": {
-      "unemployment": 4.7,
+      "unemployment": 4.6,
       "unemploymentSeries": [
-        5.4,
         5.4,
         5.4,
         5.4,
@@ -4445,15 +4448,15 @@ export default {
         5,
         4.8,
         4.7,
-        4.7
+        4.7,
+        4.6
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
-      "overdoseRate": 37,
+      "overdoseRate": 38,
       "overdoseSeries": [
-        48,
         48,
         48,
         47,
@@ -4476,17 +4479,17 @@ export default {
         38,
         38,
         37,
-        37
+        37,
+        38
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 16,
       "suicideRate": 18.4,
       "homicideRate": 7,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -4508,10 +4511,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -4534,7 +4537,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 85198,
       "incomeSeries": [
@@ -4575,9 +4579,8 @@ export default {
       "ppVirtual": 0
     },
     "NH": {
-      "unemployment": 2.5,
+      "unemployment": 2.3,
       "unemploymentSeries": [
-        2.9,
         3,
         3,
         3.1,
@@ -4599,15 +4602,15 @@ export default {
         2.8,
         2.8,
         2.6,
-        2.5
+        2.5,
+        2.3
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 16,
       "overdoseSeries": [
-        25,
         24,
         23,
         21,
@@ -4629,18 +4632,18 @@ export default {
         18,
         18,
         18,
+        18,
         17,
         16
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 10.2,
       "suicideRate": 16.4,
       "homicideRate": 1.3,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -4662,10 +4665,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -4688,7 +4691,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 106759,
       "incomeSeries": [
@@ -4729,9 +4733,8 @@ export default {
       "ppVirtual": 1
     },
     "NJ": {
-      "unemployment": 4.2,
+      "unemployment": 4.1,
       "unemploymentSeries": [
-        4.8,
         4.8,
         4.9,
         5,
@@ -4753,15 +4756,15 @@ export default {
         4.4,
         4.3,
         4.2,
-        4.2
+        4.2,
+        4.1
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 15,
       "overdoseSeries": [
-        24,
         23,
         23,
         22,
@@ -4784,17 +4787,17 @@ export default {
         17,
         16,
         16,
+        15,
         15
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 3.7,
       "suicideRate": 6.7,
       "homicideRate": 2.6,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -4816,10 +4819,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -4842,7 +4845,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 107797,
       "incomeSeries": [
@@ -4883,9 +4887,8 @@ export default {
       "ppVirtual": 1
     },
     "NM": {
-      "unemployment": 4.8,
+      "unemployment": 4.7,
       "unemploymentSeries": [
-        4.2,
         4.2,
         4.1,
         4.1,
@@ -4907,15 +4910,15 @@ export default {
         4.8,
         4.7,
         4.7,
-        4.8
+        4.8,
+        4.7
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
-      "overdoseRate": 53,
+      "overdoseRate": 54,
       "overdoseSeries": [
-        40,
         40,
         39,
         39,
@@ -4938,17 +4941,17 @@ export default {
         50,
         51,
         53,
-        53
+        54,
+        54
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 26.3,
       "suicideRate": 23.4,
       "homicideRate": 12.9,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -4970,10 +4973,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -4996,7 +4999,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 70342,
       "incomeSeries": [
@@ -5037,9 +5041,8 @@ export default {
       "ppVirtual": 1
     },
     "NY": {
-      "unemployment": 4.2,
+      "unemployment": 4.1,
       "unemploymentSeries": [
-        4.1,
         4.1,
         4.1,
         4.1,
@@ -5061,15 +5064,15 @@ export default {
         4.4,
         4.3,
         4.3,
-        4.2
+        4.2,
+        4.1
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
-      "overdoseRate": 18,
+      "overdoseRate": 17,
       "overdoseSeries": [
-        29,
         27,
         27,
         26,
@@ -5090,19 +5093,19 @@ export default {
         19,
         19,
         19,
+        19,
         18,
         18,
-        18
+        17
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 4.4,
       "suicideRate": 8.3,
       "homicideRate": 3.5,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -5124,10 +5127,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -5150,7 +5153,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 89210,
       "incomeSeries": [
@@ -5193,7 +5197,6 @@ export default {
     "NC": {
       "unemployment": 3.4,
       "unemploymentSeries": [
-        3.7,
         3.8,
         3.8,
         3.8,
@@ -5215,15 +5218,15 @@ export default {
         3.6,
         3.5,
         3.4,
+        3.4,
         3.4
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 18,
       "overdoseSeries": [
-        27,
         26,
         26,
         26,
@@ -5242,21 +5245,21 @@ export default {
         23,
         23,
         22,
-        22,
         21,
         20,
         19,
+        19,
+        18,
         18
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 16.1,
       "suicideRate": 14.3,
       "homicideRate": 7,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -5278,10 +5281,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -5304,7 +5307,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 77638,
       "incomeSeries": [
@@ -5345,9 +5349,8 @@ export default {
       "ppVirtual": 1
     },
     "ND": {
-      "unemployment": 2.2,
+      "unemployment": 2.3,
       "unemploymentSeries": [
-        2.5,
         2.5,
         2.6,
         2.6,
@@ -5369,17 +5372,17 @@ export default {
         2.2,
         2.2,
         2.2,
-        2.2
+        2.2,
+        2.3
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 13,
       "overdoseSeries": [
         16,
         16,
-        16,
         15,
         15,
         15,
@@ -5400,17 +5403,17 @@ export default {
         14,
         14,
         14,
+        13,
         13
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 13.2,
       "suicideRate": 18.1,
       "homicideRate": 2.4,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -5432,10 +5435,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -5458,7 +5461,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 81545,
       "incomeSeries": [
@@ -5502,7 +5506,6 @@ export default {
     "OH": {
       "unemployment": 3.4,
       "unemploymentSeries": [
-        4.7,
         4.8,
         4.8,
         4.9,
@@ -5524,15 +5527,15 @@ export default {
         3.4,
         3.3,
         3.4,
+        3.4,
         3.4
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 20,
       "overdoseSeries": [
-        32,
         31,
         30,
         29,
@@ -5555,17 +5558,17 @@ export default {
         20,
         20,
         20,
+        20,
         20
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 14.1,
       "suicideRate": 14.7,
       "homicideRate": 6.2,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -5587,10 +5590,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -5613,7 +5616,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 74804,
       "incomeSeries": [
@@ -5654,9 +5658,8 @@ export default {
       "ppVirtual": 2
     },
     "OK": {
-      "unemployment": 4.1,
+      "unemployment": 4,
       "unemploymentSeries": [
-        3.1,
         3.1,
         3.1,
         3.1,
@@ -5678,15 +5681,15 @@ export default {
         4.3,
         4.3,
         4.2,
-        4.1
+        4.1,
+        4
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
-      "overdoseRate": 19,
+      "overdoseRate": 18,
       "overdoseSeries": [
-        29,
         28,
         27,
         26,
@@ -5707,19 +5710,19 @@ export default {
         22,
         22,
         21,
+        21,
         20,
         20,
-        19
+        18
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 18.2,
       "suicideRate": 20,
       "homicideRate": 6.8,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -5741,10 +5744,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -5767,7 +5770,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 68441,
       "incomeSeries": [
@@ -5808,9 +5812,8 @@ export default {
       "ppVirtual": 0
     },
     "OR": {
-      "unemployment": 4.9,
+      "unemployment": 4.7,
       "unemploymentSeries": [
-        4.5,
         4.7,
         4.8,
         4.9,
@@ -5832,15 +5835,15 @@ export default {
         5.2,
         5.1,
         5,
-        4.9
+        4.8,
+        4.7
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
-      "overdoseRate": 13,
+      "overdoseRate": 11,
       "overdoseSeries": [
-        42,
         40,
         39,
         38,
@@ -5863,17 +5866,17 @@ export default {
         20,
         17,
         15,
-        13
+        13,
+        11
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 13.7,
       "suicideRate": 20.4,
       "homicideRate": 3.7,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -5895,10 +5898,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -5921,7 +5924,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 86953,
       "incomeSeries": [
@@ -5962,9 +5966,8 @@ export default {
       "ppVirtual": 2
     },
     "PA": {
-      "unemployment": 3.5,
+      "unemployment": 3.4,
       "unemploymentSeries": [
-        4,
         4,
         4.1,
         4.1,
@@ -5986,15 +5989,15 @@ export default {
         3.9,
         3.7,
         3.6,
-        3.5
+        3.5,
+        3.4
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 19,
       "overdoseSeries": [
-        30,
         29,
         28,
         27,
@@ -6017,17 +6020,17 @@ export default {
         21,
         21,
         20,
+        19,
         19
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 11.3,
       "suicideRate": 13.9,
       "homicideRate": 4.9,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -6049,10 +6052,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -6075,7 +6078,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 81473,
       "incomeSeries": [
@@ -6116,9 +6120,8 @@ export default {
       "ppVirtual": 3
     },
     "RI": {
-      "unemployment": 3.5,
+      "unemployment": 3.4,
       "unemploymentSeries": [
-        4.5,
         4.5,
         4.5,
         4.5,
@@ -6140,15 +6143,15 @@ export default {
         3.9,
         3.7,
         3.6,
-        3.5
+        3.5,
+        3.4
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
-      "overdoseRate": 17,
+      "overdoseRate": 18,
       "overdoseSeries": [
-        36,
         35,
         35,
         34,
@@ -6167,21 +6170,21 @@ export default {
         21,
         20,
         19,
-        18,
+        19,
         17,
         17,
-        16,
-        17
+        17,
+        17,
+        18
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 5.3,
       "suicideRate": 8.3,
       "homicideRate": 2.2,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -6203,10 +6206,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -6229,7 +6232,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 91039,
       "incomeSeries": [
@@ -6272,7 +6276,6 @@ export default {
     "SC": {
       "unemployment": 3.9,
       "unemploymentSeries": [
-        4.3,
         4.2,
         4.1,
         4.1,
@@ -6294,15 +6297,15 @@ export default {
         4.2,
         4.1,
         4,
+        3.9,
         3.9
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 22,
       "overdoseSeries": [
-        33,
         32,
         31,
         29,
@@ -6325,17 +6328,17 @@ export default {
         24,
         23,
         23,
+        22,
         22
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 19.9,
       "suicideRate": 15.9,
       "homicideRate": 9.5,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -6357,10 +6360,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -6383,7 +6386,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 73672,
       "incomeSeries": [
@@ -6427,7 +6431,6 @@ export default {
       "unemployment": 2,
       "unemploymentSeries": [
         1.9,
-        1.9,
         2,
         2,
         2,
@@ -6444,6 +6447,7 @@ export default {
         2.3,
         2.2,
         2.1,
+        2,
         2,
         2,
         2,
@@ -6451,12 +6455,11 @@ export default {
         2
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 9,
       "overdoseSeries": [
-        10,
         10,
         9,
         10,
@@ -6479,17 +6482,17 @@ export default {
         10,
         9,
         9,
+        9,
         9
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 16.1,
       "suicideRate": 22.8,
       "homicideRate": 6.2,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -6511,10 +6514,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -6537,7 +6540,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 80506,
       "incomeSeries": [
@@ -6578,9 +6582,8 @@ export default {
       "ppVirtual": 1
     },
     "TN": {
-      "unemployment": 3.4,
+      "unemployment": 3.5,
       "unemploymentSeries": [
-        3.6,
         3.5,
         3.5,
         3.5,
@@ -6602,15 +6605,15 @@ export default {
         3.4,
         3.4,
         3.4,
-        3.4
+        3.4,
+        3.5
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
-      "overdoseRate": 28,
+      "overdoseRate": 27,
       "overdoseSeries": [
-        45,
         43,
         41,
         39,
@@ -6633,17 +6636,17 @@ export default {
         29,
         29,
         28,
-        28
+        28,
+        27
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 19.8,
       "suicideRate": 17.2,
       "homicideRate": 9.2,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -6665,10 +6668,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -6691,7 +6694,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 75875,
       "incomeSeries": [
@@ -6732,9 +6736,8 @@ export default {
       "ppVirtual": 1
     },
     "TX": {
-      "unemployment": 4.4,
+      "unemployment": 4.3,
       "unemploymentSeries": [
-        4.2,
         4.1,
         4.1,
         4.1,
@@ -6756,16 +6759,16 @@ export default {
         4.5,
         4.4,
         4.4,
-        4.4
+        4.4,
+        4.3
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 15,
       "overdoseSeries": [
         18,
-        18,
         17,
         17,
         17,
@@ -6774,6 +6777,7 @@ export default {
         16,
         16,
         16,
+        15,
         15,
         15,
         15,
@@ -6790,14 +6794,13 @@ export default {
         15
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 13.6,
       "suicideRate": 14,
       "homicideRate": 5.7,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -6819,10 +6822,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -6845,7 +6848,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 82625,
       "incomeSeries": [
@@ -6886,11 +6890,10 @@ export default {
       "ppVirtual": 1
     },
     "UT": {
-      "unemployment": 3.5,
+      "unemployment": 3.4,
       "unemploymentSeries": [
         3.3,
         3.3,
-        3.3,
         3.4,
         3.4,
         3.4,
@@ -6910,16 +6913,16 @@ export default {
         3.6,
         3.5,
         3.5,
-        3.5
+        3.5,
+        3.4
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 19,
       "overdoseSeries": [
         22,
-        22,
         21,
         22,
         21,
@@ -6936,6 +6939,7 @@ export default {
         20,
         20,
         20,
+        19,
         19,
         19,
         19,
@@ -6944,14 +6948,13 @@ export default {
         19
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 13.8,
       "suicideRate": 19.7,
       "homicideRate": 2.3,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -6973,10 +6976,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -6999,7 +7002,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 99311,
       "incomeSeries": [
@@ -7043,7 +7047,6 @@ export default {
       "unemployment": 2.6,
       "unemploymentSeries": [
         2.5,
-        2.5,
         2.6,
         2.6,
         2.6,
@@ -7056,6 +7059,7 @@ export default {
         2.7,
         2.7,
         2.7,
+        2.6,
         2.6,
         2.6,
         2.6,
@@ -7067,12 +7071,11 @@ export default {
         2.6
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
-      "overdoseRate": 24,
+      "overdoseRate": 23,
       "overdoseSeries": [
-        37,
         35,
         35,
         34,
@@ -7095,17 +7098,17 @@ export default {
         24,
         24,
         24,
-        24
+        24,
+        23
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 14.1,
       "suicideRate": 18.2,
       "homicideRate": 3,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -7127,10 +7130,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -7153,7 +7156,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 86018,
       "incomeSeries": [
@@ -7197,7 +7201,6 @@ export default {
       "unemployment": 3.6,
       "unemploymentSeries": [
         3.1,
-        3.1,
         3.2,
         3.2,
         3.3,
@@ -7218,15 +7221,15 @@ export default {
         3.7,
         3.6,
         3.6,
+        3.6,
         3.6
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 14,
       "overdoseSeries": [
-        22,
         21,
         20,
         19,
@@ -7249,17 +7252,17 @@ export default {
         15,
         14,
         14,
+        14,
         14
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 12.3,
       "suicideRate": 12.5,
       "homicideRate": 5.5,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -7281,10 +7284,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -7307,7 +7310,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 99322,
       "incomeSeries": [
@@ -7348,9 +7352,8 @@ export default {
       "ppVirtual": 2
     },
     "WA": {
-      "unemployment": 4.7,
+      "unemployment": 4.6,
       "unemploymentSeries": [
-        4.3,
         4.3,
         4.4,
         4.4,
@@ -7372,15 +7375,15 @@ export default {
         5,
         4.9,
         4.8,
-        4.7
+        4.7,
+        4.6
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 32,
       "overdoseSeries": [
-        44,
         43,
         42,
         41,
@@ -7403,17 +7406,17 @@ export default {
         34,
         33,
         32,
+        32,
         32
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 11,
       "suicideRate": 15,
       "homicideRate": 4.1,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -7435,10 +7438,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -7461,7 +7464,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 101946,
       "incomeSeries": [
@@ -7502,9 +7506,8 @@ export default {
       "ppVirtual": 2
     },
     "WV": {
-      "unemployment": 4,
+      "unemployment": 3.9,
       "unemploymentSeries": [
-        3.9,
         3.9,
         3.8,
         3.8,
@@ -7526,15 +7529,15 @@ export default {
         4.1,
         4,
         4,
-        4
+        4,
+        3.9
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 34,
       "overdoseSeries": [
-        60,
         57,
         54,
         52,
@@ -7557,17 +7560,17 @@ export default {
         37,
         36,
         36,
+        34,
         34
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 13.9,
       "suicideRate": 16.2,
       "homicideRate": 4.4,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -7589,10 +7592,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -7615,7 +7618,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 61340,
       "incomeSeries": [
@@ -7658,7 +7662,6 @@ export default {
     "WI": {
       "unemployment": 3.3,
       "unemploymentSeries": [
-        3.1,
         3.2,
         3.3,
         3.3,
@@ -7680,15 +7683,15 @@ export default {
         3.3,
         3.2,
         3.2,
+        3.3,
         3.3
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 16,
       "overdoseSeries": [
-        24,
         23,
         22,
         21,
@@ -7711,17 +7714,17 @@ export default {
         16,
         16,
         16,
+        16,
         16
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 11.6,
       "suicideRate": 14.2,
       "homicideRate": 4.6,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -7743,10 +7746,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -7769,7 +7772,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 80213,
       "incomeSeries": [
@@ -7810,10 +7814,9 @@ export default {
       "ppVirtual": 1
     },
     "WY": {
-      "unemployment": 3.1,
+      "unemployment": 3.2,
       "unemploymentSeries": [
         3.3,
-        3.3,
         3.2,
         3.2,
         3.2,
@@ -7834,15 +7837,15 @@ export default {
         3,
         3,
         3,
-        3.1
+        3.1,
+        3.2
       ],
       "unemploymentSpan": [
-        "Nov 2024",
-        "Oct 2026"
+        "Dec 2024",
+        "Nov 2026"
       ],
       "overdoseRate": 16,
       "overdoseSeries": [
-        22,
         21,
         20,
         20,
@@ -7865,17 +7868,17 @@ export default {
         15,
         15,
         15,
+        16,
         16
       ],
       "overdoseSpan": [
-        "Jul 2024",
-        "Jun 2026"
+        "Aug 2024",
+        "Jul 2026"
       ],
       "firearmRate": 23.9,
       "suicideRate": 27.7,
       "homicideRate": 4,
       "unemploymentPeriods": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -7897,10 +7900,10 @@ export default {
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "overdosePeriods": [
-        "2024-07",
         "2024-08",
         "2024-09",
         "2024-10",
@@ -7923,7 +7926,8 @@ export default {
         "2026-03",
         "2026-04",
         "2026-05",
-        "2026-06"
+        "2026-06",
+        "2026-07"
       ],
       "income": 80894,
       "incomeSeries": [
@@ -7966,7 +7970,7 @@ export default {
   },
   "metros": {
     "NYC": {
-      "overdoseRate": 22,
+      "overdoseRate": 21,
       "income": 83778
     },
     "LAX": {
