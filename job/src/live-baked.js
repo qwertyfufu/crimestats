@@ -4,7 +4,7 @@ export default {
   "meta": {
     "unemploymentPeriod": "November 2026",
     "overdosePeriod": "12 months ending Jul 2026",
-    "updated": "2026-12-21",
+    "updated": "2026-12-28",
     "nchsPeriod": "2025 Q2",
     "seriesGaps": {
       "unemployment": [
@@ -21,68 +21,69 @@ export default {
     "sourceStatus": {
       "BLS": {
         "status": "ok",
-        "attempted": "2026-12-21",
-        "retrieved": "2026-12-21",
+        "attempted": "2026-12-28",
+        "retrieved": "2026-12-28",
         "period": "November 2026"
       },
       "CDC": {
         "status": "ok",
-        "attempted": "2026-12-21",
-        "retrieved": "2026-12-21",
+        "attempted": "2026-12-28",
+        "retrieved": "2026-12-28",
         "period": "12 months ending Jul 2026"
       },
       "NCHS": {
         "status": "ok",
-        "attempted": "2026-12-21",
-        "retrieved": "2026-12-21",
+        "attempted": "2026-12-28",
+        "retrieved": "2026-12-28",
         "period": "2025 Q2"
       },
       "Census": {
-        "status": "ok",
-        "attempted": "2026-12-21",
+        "status": "failed",
+        "attempted": "2026-12-28",
         "retrieved": "2026-12-21",
-        "period": "ACS 2025"
+        "period": "ACS 2025",
+        "reason": "data.census.gov 2021: HTTP 204"
       },
       "FBI": {
         "status": "failed",
-        "attempted": "2026-12-21",
+        "attempted": "2026-12-28",
         "retrieved": "2026-12-15",
         "period": "FBI 2025",
-        "reason": "CDE catalogue no longer lists estimated_crimes_1979_YYYY.csv"
+        "reason": "fetch failed"
       },
       "CPI": {
         "status": "ok",
-        "attempted": "2026-12-21",
-        "retrieved": "2026-12-21",
+        "attempted": "2026-12-28",
+        "retrieved": "2026-12-28",
         "period": "CPI-U 2018–2024"
       },
       "PP": {
         "status": "ok",
-        "attempted": "2026-12-21",
-        "retrieved": "2026-12-21",
+        "attempted": "2026-12-28",
+        "retrieved": "2026-12-28",
         "period": "December 2026"
       },
       "ICE": {
         "status": "ok",
-        "attempted": "2026-12-21",
-        "retrieved": "2026-12-21",
+        "attempted": "2026-12-28",
+        "retrieved": "2026-12-28",
         "period": "FY2026, data to Jul 9, 2026"
       },
       "SNAP": {
         "status": "ok",
-        "attempted": "2026-12-21",
-        "retrieved": "2026-12-21",
+        "attempted": "2026-12-28",
+        "retrieved": "2026-12-28",
         "period": "FY2025"
       },
       "Cities": {
         "status": "ok",
-        "attempted": "2026-12-21",
-        "retrieved": "2026-12-21",
+        "attempted": "2026-12-28",
+        "retrieved": "2026-12-28",
         "period": "ACS 2025"
       }
     },
-    "attempted": "2026-12-21",
-    "generation": "2026-12-21-ee7d76",
+    "attempted": "2026-12-28",
+    "generation": "2026-12-28-7f0ce5",
     "vintages": {
       "income": "ACS 2025",
       "violentCrime": "FBI 2025",
@@ -106,6 +107,7 @@ export default {
     "ppPeriod": "December 2026",
     "cityIncomePeriod": "ACS 2025",
     "staleSources": [
+      "Census",
       "FBI"
     ]
   },
